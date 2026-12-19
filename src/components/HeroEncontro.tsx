@@ -157,7 +157,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
               className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-[#48105B]/12 bg-[#FFE1E9] px-4 py-1.5 text-sm font-bold text-[#48105B]"
             >
               <FourPointSparkle size={13} fill="#FF3A6B" />
-              <span>Laboratório criativo de personalizados • por Dani Lima</span>
+              <span>Laboratório criativo de personalizados</span>
             </motion.div>
 
             <h1 className="font-fredoka text-[2.75rem] leading-[1.03] font-semibold tracking-[-0.02em] text-[#48105B] sm:text-6xl lg:text-[4.35rem]">
