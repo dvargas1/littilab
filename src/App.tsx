@@ -46,7 +46,7 @@ export function App() {
         {/* 2. Interactive Drag & Play Workbench — "Mesa de Ateliê" */}
         <WorkbenchSection />
 
-        {/* 3. Living Scroll Story — "A Papelitti é a origem, não um molde" */}
+        {/* 3. The lab's pillars: inspire, create, share */}
         <OriginScrollSection />
 
         {/* 4. Editorial Showcase + Slide-over Drawer — "Universo de Possibilidades" */}
@@ -56,12 +56,12 @@ export function App() {
           onPrefillIdea={handlePrefillIdea}
         />
 
-        {/* 5. Live Creation Sheet — "Vamos dar uma forma só sua à ideia?" */}
+        {/* 5. Creation brief for products, projects and experiences */}
         <CreationStudioSection prefillData={prefillData} />
       </main>
 
       {/* Editorial Footer */}
-      <Footer onSelectCategory={setActiveCategory} />
+      <Footer />
     </div>
   );
 }

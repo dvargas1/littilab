@@ -252,7 +252,7 @@ const EditorialProjectVisual: React.FC<{
               </div>
               <div>
                 <p className="font-fredoka text-sm font-semibold">
-                  Sua ideia. Outro nível de surpresa.
+                  Um lugar para criar, experimentar e compartilhar.
                 </p>
               </div>
             </div>
@@ -409,11 +409,11 @@ export const ShowcaseSection: React.FC<ShowcaseSectionProps> = ({
             <span>Vitrine editorial • Frentes de criação</span>
           </div>
           <h2 className="font-fredoka text-3xl leading-[1.08] font-semibold text-[#48105B] sm:text-5xl">
-            Um universo de possibilidades para a sua ideia ganhar corpo.
+            Produtos, projetos e experiências criativas.
           </h2>
           <p className="mt-3 text-left text-base leading-relaxed text-[#48105B]/82 sm:text-lg">
-            Filtre por frente criativa ou clique em qualquer cartão para abrir a
-            ficha de materiais, acabamentos e personalizações possíveis.
+            Conheça algumas possibilidades da Litti Lab: criações autorais,
+            personalizados, presentes e soluções para pessoas e marcas.
           </p>
         </div>
 

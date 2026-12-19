@@ -1,6 +1,6 @@
 # Litti Lab
 
-Site editorial mobile-first da **Litti Lab** (por Dani Lima / [@litti.lab](https://www.instagram.com/litti.lab/)), laboratório criativo de papelaria autoral, impressão 3D, mesa posta e presentes sob medida no Rio de Janeiro.
+Site editorial mobile-first da **Litti Lab** ([@litti.lab](https://www.instagram.com/litti.lab/)), laboratório criativo no Rio de Janeiro. Produtos, projetos, oficinas, workshops e encontros para inspirar, criar e compartilhar.
 
 ## Como rodar localmente
 

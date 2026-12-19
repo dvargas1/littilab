@@ -38,15 +38,15 @@ export const WORKBENCH_PIECES: WorkbenchPiece[] = [
     kind: "swatch",
     scattered: { x: -300, y: -65, rotate: -7 },
     organized: { x: -310, y: -115, rotate: 0 },
-    curiosityTitle: "O olhar que veio da Papelitti",
+    curiosityTitle: "Imaginar começa com curiosidade",
     curiosityBody:
-      "Antes de pensar no formato final, escolhemos o peso na mão e o contraste entre o Creme respiro e o Aubergine criação. Papel bom não é só suporte: ele dita o ritmo de como alguém abre uma surpresa.",
+      "Um material, uma cor ou uma textura podem despertar caminhos diferentes. Aqui, referências e experimentos ajudam cada pessoa a descobrir o que pode criar.",
     materialSpec: "Papéis 240g a 360g • Corte de precisão",
   },
   {
     id: "cartao-encontro",
     code: "AM-02",
-    title: "Feito para surpreender. Pensado para você.",
+    title: "Criar abre possibilidades",
     subtitle: "Cartão-manifesto com borda serrilhada",
     tag: "Histórias Reais",
     kind: "postcard",
@@ -54,7 +54,7 @@ export const WORKBENCH_PIECES: WorkbenchPiece[] = [
     organized: { x: 0, y: -115, rotate: 0 },
     curiosityTitle: "Pessoas vêm antes do objeto",
     curiosityBody:
-      "Na Litti Lab, nenhum pedido começa por um catálogo engessado. Começamos perguntando quem vai receber, qual memória aquela data carrega e que sensação deve permanecer depois.",
+      "Produtos, projetos e soluções criativas ganham forma com atenção às pessoas, aos usos e às histórias por trás de cada pedido.",
     materialSpec: "Tipografia expressiva • Acabamento fosco",
   },
   {
@@ -66,9 +66,9 @@ export const WORKBENCH_PIECES: WorkbenchPiece[] = [
     kind: "badge3d",
     scattered: { x: 285, y: -58, rotate: -5.5 },
     organized: { x: 310, y: -115, rotate: 0 },
-    curiosityTitle: "Quando a ideia pede tridimensionalidade",
+    curiosityTitle: "Experimentar novos caminhos",
     curiosityBody:
-      "A impressão 3D entrou no laboratório para criar peças com presença física real: bases estruturais, porta-guardanapos autorais, tags em relevo, marcadores e objetos exclusivos desenhados do zero.",
+      "Com papel, impressão 3D e outros recursos, testamos formas, materiais e técnicas para desenvolver peças, projetos e experiências.",
     materialSpec: "Polímero PLA/Silk • Camadas de 0.16mm",
   },
   {
@@ -80,9 +80,9 @@ export const WORKBENCH_PIECES: WorkbenchPiece[] = [
     kind: "tabletag",
     scattered: { x: -275, y: 125, rotate: 6 },
     organized: { x: -310, y: 118, rotate: 0 },
-    curiosityTitle: "A mesa como palco de encontro",
+    curiosityTitle: "Criar também é compartilhar",
     curiosityBody:
-      "Menus recortados, marcadores de lugar com relevo 3D e detalhes personalizados que transformam um jantar íntimo ou celebração em uma experiência pensada ponta a ponta.",
+      "Oficinas, workshops e encontros aproximam pessoas, compartilham aprendizados e abrem espaço para criar em conjunto.",
     materialSpec: "Dupla camada + Ilhós / Encaixe seco",
   },
   {
@@ -108,9 +108,9 @@ export const WORKBENCH_PIECES: WorkbenchPiece[] = [
     kind: "hybrid",
     scattered: { x: 295, y: 120, rotate: 5 },
     organized: { x: 310, y: 118, rotate: 0 },
-    curiosityTitle: "Criação possível na vida real",
+    curiosityTitle: "Ideias que viram projetos",
     curiosityBody:
-      "No ateliê da Dani Lima, no Rio de Janeiro, combinamos a delicadeza gráfica do papel com a durabilidade de peças impressas em 3D — criando kits e presentes com assinatura única.",
+      "Desenvolvemos projetos sob medida para pessoas, marcas e comunidades, combinando escuta, repertório criativo e diferentes materiais.",
     materialSpec: "Projeto multimaterial • Rio de Janeiro",
   },
 ];
@@ -128,40 +128,40 @@ export interface StoryAct {
 export const STORY_ACTS: StoryAct[] = [
   {
     number: "01",
-    eyebrow: "Raiz autoral • Papelitti",
-    title: "A origem no papel e no detalhe",
-    quote: "A Papelitti é a origem, não um molde.",
-    body: "Tudo começou entre folhas escolhidas a dedo, vincos limpos e recortes em camadas. Na Papelitti, Dani Lima construiu um olhar atento para proporção, harmonia de cores e acabamento impecável — aprendendo que cada dobra conta algo sobre o cuidado de quem entrega.",
+    eyebrow: "Inspirar • Imaginar possibilidades",
+    title: "Toda criação começa com curiosidade",
+    quote: "Nunca fez? Talvez seja por aí que tudo começa.",
+    body: "Acreditamos que toda pessoa tem ideias que merecem espaço para existir. Inspiração, ferramentas, conhecimento e outras pessoas ajudam a descobrir novas formas de fazer acontecer.",
     highlights: [
-      "Curadoria rigorosa de papéis e texturas",
-      "Composição em camadas com acabamento artesanal",
-      " Sensibilidade editorial em cada escolha de cor",
+      "Referências que despertam novas possibilidades",
+      "Espaço para explorar materiais, técnicas e ideias",
+      "Criatividade acessível para quem está começando",
     ],
     accent: "creme",
   },
   {
     number: "02",
-    eyebrow: "Olhar compartilhado",
-    title: "O encontro criativo",
-    quote: "O encontro vira possibilidade.",
-    body: "Com o tempo, os pedidos passaram a trazer perguntas maiores: como traduzir a identidade de uma marca em um presente memorável? Como marcar uma celebração sem cair no óbvio? Quando a intenção de quem procura encontra a escuta de quem cria, nasce uma forma inédita.",
+    eyebrow: "Criar • Desenvolver ideias",
+    title: "Ideias ganham forma no fazer",
+    quote: "O que podemos criar hoje?",
+    body: "Somos um laboratório de criação e experiências. Desenvolvemos produtos, projetos e soluções sob medida, unindo experimentação, conhecimento e cuidado em cada etapa.",
     highlights: [
-      "Escuta próxima antes de desenhar qualquer peça",
-      "Projetos pensados para pessoas, marcas e rituais",
-      "Zero fórmulas prontas: cada briefing abre um caminho",
+      "Litti Cria: produtos, presentes e projetos autorais",
+      "Litti Experiências: oficinas, workshops e encontros",
+      "Litti Desenvolve: soluções criativas para marcas",
     ],
     accent: "rosa",
   },
   {
     number: "03",
-    eyebrow: "Laboratório multimaterial hoje",
-    title: "O DNA fica. O universo se abre.",
-    quote: "De uma origem em papel a um universo de possibilidades.",
-    body: "Hoje, a Litti Lab expande aquela mesma precisão artesanal para novas matérias. Unimos papelaria criativa, impressão 3D autoral, mesa posta e kits sob medida — criando objetos híbridos que permanecem na casa, na mesa de trabalho e na memória.",
+    eyebrow: "Compartilhar • Criar em comunidade",
+    title: "Juntas, as ideias vão mais longe",
+    quote: "Uma ideia puxa outra.",
+    body: "Criar também é trocar. A Litti Comunidade reúne encontros, aprendizados e iniciativas colaborativas para que mais mulheres explorem a criatividade e façam juntas.",
     highlights: [
-      "Impressão 3D integrada à papelaria de alto padrão",
-      "Kits corporativos, datas especiais e mesa posta",
-      "Criação possível na vida real, direto do Rio de Janeiro",
+      "Encontros e experiências para criar em conjunto",
+      "Troca de saberes, referências e descobertas",
+      "Um espaço acolhedor para experimentar e aprender",
     ],
     accent: "laranja",
   },
@@ -232,7 +232,7 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
     category: "Impressão 3D",
     secondaryTag: "Volume & Textura",
     summary:
-      "Peças tridimensionais com tipografia tátil, iniciais, símbolos ou formas orgânicas que transformam embalagens, malas e presentes.",
+      "Peças tridimensionais com tipografia tátil, iniciais, símbolos ou formas orgânicas para personalizar embalagens, malas e presentes.",
     editorialNote: "Série Polímero • Moldura pronta para foto macro de camadas",
     span: "tall",
     visualVariant: "relevo-3d",
@@ -286,9 +286,9 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
     id: "papelaria-afetiva-editorial",
     title: "Papelaria Criativa em Camadas & Datas",
     category: "Papelaria Criativa",
-    secondaryTag: "DNA Papelitti",
+    secondaryTag: "Papelaria criativa",
     summary:
-      "Cartões tridimensionais em recorte, envelopes forrados, embalagens criativas e edições sazonais que honram nossa origem no papel.",
+      "Cartões em camadas, envelopes, convites e embalagens criativas desenvolvidos para diferentes ocasiões e projetos.",
     editorialNote: "Corte & Dobra • Espaço editorial para fotografia de detalhe",
     span: "regular",
     visualVariant: "papelaria-identidade",
@@ -344,7 +344,7 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
     category: "Brindes & Kits",
     secondaryTag: "Projetos B2B & Estúdios",
     summary:
-      "Esqueça objetos genéricos de catálogo: criamos séries sob medida que traduzem o repertório da sua marca com calor humano.",
+      "Criamos séries sob medida que levam a identidade da sua marca a brindes, kits e experiências com cuidado autoral.",
     editorialNote: "Projetos Sob Medida • Espaço editorial para acervo B2B",
     span: "wide",
     visualVariant: "kit-boas-vindas",
@@ -369,6 +369,10 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
 ];
 
 export const OCCASION_OPTIONS = [
+  "Produtos e presentes personalizados",
+  "Projeto para minha marca",
+  "Oficina ou workshop",
+  "Encontro ou comunidade",
   "Presente especial",
   "Evento & Festa",
   "Marca & Corporativo",
@@ -436,7 +440,7 @@ export const QUANTITY_OPTIONS = [
 ];
 
 export const SPARK_PROMPTS = [
-  "Quero surpreender convidados em um jantar íntimo com menu e detalhe 3D.",
-  "Preciso de um kit de boas-vindas autoral para novos clientes do meu estúdio.",
-  "Quero transformar uma ideia de presente pessoal em algo único com papel e volume.",
+  "Quero criar produtos ou presentes personalizados.",
+  "Quero desenvolver um projeto criativo para minha marca.",
+  "Quero participar de uma oficina, workshop ou encontro criativo.",
 ];

@@ -113,7 +113,7 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
       setToastMsg(
         prefillData.projectTitle
           ? `Ficha inspirada em “${prefillData.projectTitle}” carregada!`
-          : "Ideia aplicada ao seu cartão!"
+          : "Ficha de criação atualizada!"
       );
       const t = setTimeout(() => setToastMsg(null), 4000);
       return () => clearTimeout(t);
@@ -133,7 +133,7 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
 
   const buildSummaryText = () => {
     const lines = [
-      "✦ Cartão-Ideia Litti Lab (@litti.lab)",
+      "✦ Ficha de criação • Litti Lab (@litti.lab)",
       "────────────────────────",
       form.clientName.trim() ? `• Nome: ${form.clientName.trim()}` : null,
       `• Momento: ${form.occasion}`,
@@ -143,8 +143,8 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
       form.dateHorizon.trim() ? `• Para quando: ${form.dateHorizon.trim()}` : null,
       form.referenceProject ? `• Referência na vitrine: ${form.referenceProject}` : null,
       form.description.trim()
-        ? `\n• Sobre a ideia:\n“${form.description.trim()}”`
-        : "\n• Quero conversar para desenhar os detalhes dessa ideia!",
+        ? `\n• Sobre o projeto:\n“${form.description.trim()}”`
+        : "\n• Quero conversar sobre uma criação ou experiência.",
     ].filter(Boolean);
 
     return lines.join("\n");
@@ -202,11 +202,11 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
             <span>Ficha de criação ao vivo • Sem burocracia</span>
           </div>
           <h2 className="font-fredoka text-3xl leading-[1.08] font-semibold text-[#48105B] sm:text-5xl">
-            Vamos dar uma forma só sua à ideia?
+            O que podemos criar hoje?
           </h2>
           <p className="mt-3 text-left text-base leading-relaxed text-[#48105B]/85 sm:text-lg">
-            Monte seu cartão-ideia abaixo em poucos toques. Ele ganha acabamento ao
-            lado em tempo real e fica pronto para iniciar nossa conversa.
+            Conte o que você procura. Vamos conversar sobre produtos, projetos,
+            oficinas ou experiências que façam sentido para você.
           </p>
         </div>
 
@@ -232,7 +232,7 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
             {/* 01. Occasion */}
             <div>
               <label className="font-fredoka block text-lg font-semibold text-[#48105B]">
-                01. Para qual momento ou pessoa?
+                01. O que você procura?
               </label>
               <div className="mt-3 flex flex-wrap gap-2.5">
                 {OCCASION_OPTIONS.map((item) => {
@@ -258,7 +258,7 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
             {/* 02. Material Universe */}
             <div>
               <label className="font-fredoka block text-lg font-semibold text-[#48105B]">
-                02. Qual universo de materiais te chama mais?
+                02. Quais materiais ou recursos te interessam?
               </label>
               <div className="mt-3 flex flex-wrap gap-2.5">
                 {UNIVERSE_OPTIONS.map((item) => {
@@ -393,7 +393,7 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
                   htmlFor="litti-story-input"
                   className="font-fredoka block text-lg font-semibold text-[#48105B]"
                 >
-                  05. Conte um pouco da história ou ideia
+                  05. Conte um pouco do que você gostaria de criar ou viver
                 </label>
               </div>
               <textarea
@@ -401,14 +401,14 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
                 rows={3}
                 value={form.description}
                 onChange={(e) => updateField("description", e.target.value)}
-                placeholder="Quem vai receber? Tem algum tema, cor ou sensação que você gostaria de provocar?"
+                placeholder="Conte sobre o projeto, a ocasião ou a experiência que você tem em mente."
                 className="mt-2.5 w-full rounded-2xl border border-[#48105B]/20 bg-[#FFF8F2] p-4 text-sm leading-relaxed text-[#48105B] placeholder:text-[#48105B]/42 focus:border-[#48105B] focus:outline-none"
               />
 
               {/* Clickable Spark Prompts */}
               <div className="mt-2.5">
                 <span className="text-xs font-bold text-[#48105B]/70">
-                  Precisa de faísca? Toque para preencher:
+                  Quer começar por aqui? Toque para preencher:
                 </span>
                 <div className="mt-2 flex flex-wrap gap-2">
                   {SPARK_PROMPTS.map((sp, idx) => (
@@ -428,21 +428,21 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
             {/* Mobile shortcut to jump straight to live preview card */}
             <div className="pt-1 lg:hidden">
               <a
-                href="#cartao-ideia-preview"
+                href="#ficha-criacao-preview"
                 className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full border border-[#48105B]/20 bg-[#FFE1E9] px-5 py-3 text-sm font-bold text-[#48105B] shadow-tactile-soft"
               >
                 <Sparkles className="h-4 w-4 text-[#FF6B0A]" />
-                <span>Ver meu Cartão-Ideia ↓</span>
+                <span>Ver minha ficha de criação ↓</span>
               </a>
             </div>
           </div>
 
           {/* RIGHT COLUMN: Sticky Live Order Card ("Cartão de Pedido Litti Lab") */}
-          <div id="cartao-ideia-preview" className="scroll-mt-24 lg:sticky lg:top-28 lg:col-span-5">
+          <div id="ficha-criacao-preview" className="scroll-mt-24 lg:sticky lg:top-28 lg:col-span-5">
             <div className="mb-3 flex items-center justify-between px-1">
               <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#48105B]">
                 <Sparkles className="h-3.5 w-3.5 text-[#FF6B0A]" />
-                Prévia ao vivo do seu Cartão-Ideia
+                Prévia da sua ficha de criação
               </span>
               <button
                 type="button"
@@ -519,7 +519,7 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
                           Preparado para
                         </span>
                         <span className="font-fredoka text-lg font-semibold text-[#48105B]">
-                          {form.clientName.trim() || "Sua próxima surpresa"}
+                          {form.clientName.trim() || "Sua criação"}
                         </span>
                       </div>
                       {form.dateHorizon.trim() && (
@@ -583,19 +583,19 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
                     {/* Story Note Box */}
                     <div className="rounded-2xl border border-dashed border-[#48105B]/22 bg-[#FFF8F2] p-3.5">
                       <span className="block text-[11px] font-bold text-[#48105B]/65">
-                        Notas da ideia
+                        Notas do projeto
                       </span>
                       <p className="mt-1 text-left text-sm leading-relaxed text-[#48105B]/90 italic">
                         {form.description.trim()
                           ? `“${form.description.trim()}”`
-                          : "“Sua ideia. Outro nível de surpresa. Vamos desenhar os detalhes juntos.”"}
+                          : "“Vamos imaginar, experimentar e fazer acontecer.”"}
                       </p>
                     </div>
                   </div>
 
                   {/* Card Footer */}
                   <div className="flex items-center justify-between bg-[#48105B] px-6 py-3 text-xs font-bold text-[#FFF8F2]">
-                    <span>@litti.lab • Dani Lima</span>
+                    <span>Litti Lab • @litti.lab</span>
                     <span className="text-[#FFE1E9]">Criação possível na vida real</span>
                   </div>
 
@@ -622,10 +622,10 @@ export const CreationStudioSection: React.FC<CreationStudioSectionProps> = ({
                       <EncontroSymbol size={42} />
                     </div>
                     <p className="font-fredoka max-w-xs text-2xl leading-snug font-semibold text-[#FFF8F2]">
-                      “Feito para surpreender. Pensado para você.”
+                      “Criar abre possibilidades.”
                     </p>
                     <p className="mt-2 text-xs text-[#FFE1E9]/85">
-                      Dani Lima analisa cada ficha pessoalmente no ateliê no Rio de Janeiro.
+                      Vamos conversar sobre cada detalhe com você, direto do Rio de Janeiro.
                     </p>
                   </div>
 

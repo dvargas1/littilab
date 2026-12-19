@@ -5,11 +5,6 @@ import {
   FourPointSparkle,
   LittiSignature,
 } from "./BrandMark";
-import type { ShowcaseCategory } from "../data/littiData";
-
-interface FooterProps {
-  onSelectCategory: (category: ShowcaseCategory) => void;
-}
 
 const BRAND_SWATCHES = [
   { name: "Rosa encontro", hex: "#FF3A6B" },
@@ -19,16 +14,10 @@ const BRAND_SWATCHES = [
   { name: "Rosa acolhimento", hex: "#FFE1E9" },
 ];
 
-export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
+export const Footer: React.FC = () => {
   const [hoveredSwatch, setHoveredSwatch] = useState<string>(
     "Cores com memória e presença."
   );
-
-  const handleCategoryJump = (cat: ShowcaseCategory) => {
-    onSelectCategory(cat);
-    const el = document.getElementById("universo");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
 
   return (
     <footer className="relative overflow-hidden bg-[#1E0B29] text-[#FFF8F2]">
@@ -49,13 +38,13 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
             <LittiSignature variant="light" symbolSize={42} />
 
             <p className="mt-6 font-fredoka max-w-md text-2xl leading-snug font-medium text-[#FFF8F2] sm:text-3xl">
-              Sua ideia. Outro nível de surpresa.
+              Um lugar para ideias ganharem vida.
             </p>
 
             <p className="mt-3 max-w-md text-left text-sm leading-relaxed text-[#FFE1E9]/85">
-              Estúdio e laboratório criativo por <strong className="text-[#FFF8F2]">Dani Lima</strong>.
-              De uma origem na papelaria autoral a um universo multimaterial com
-              impressão 3D, mesa posta e presentes pensados para pessoas reais.
+              Somos um laboratório de criação e experiências no Rio de Janeiro.
+              Inspiramos, criamos e compartilhamos por meio de produtos, projetos,
+              oficinas, workshops e encontros.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -82,22 +71,17 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
                 Frentes do laboratório
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
-                {(
-                  [
-                    "Brindes & Kits",
-                    "Impressão 3D",
-                    "Papelaria Criativa",
-                    "Mesa Posta & Datas",
-                  ] as ShowcaseCategory[]
-                ).map((cat) => (
-                  <li key={cat}>
-                    <button
-                      type="button"
-                      onClick={() => handleCategoryJump(cat)}
-                      className="text-left font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A] cursor-pointer"
-                    >
-                      {cat}
-                    </button>
+                {[
+                  ["Litti Cria", "Produtos, presentes e projetos autorais"],
+                  ["Litti Experiências", "Oficinas, workshops e encontros"],
+                  ["Litti Desenvolve", "Soluções sob medida para marcas"],
+                  ["Litti Comunidade", "Trocas e iniciativas colaborativas"],
+                ].map(([name, detail]) => (
+                  <li key={name} className="text-sm">
+                    <span className="font-semibold text-[#FFE1E9]/90">
+                      {name}
+                    </span>
+                    <p className="text-xs text-[#FFE1E9]/65">{detail}</p>
                   </li>
                 ))}
               </ul>
@@ -105,7 +89,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
 
             <div className="mt-8 sm:mt-0">
               <h3 className="font-fredoka text-lg font-semibold text-[#FFF8F2]">
-                Navegar pela mesa
+                Explorar o site
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li>
@@ -113,15 +97,15 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
                     href="#mesa-atelie"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Mesa de ateliê interativa
+                    Materiais e técnicas
                   </a>
                 </li>
                 <li>
                   <a
-                    href="#nossa-origem"
+                    href="#laboratorio"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Da Papelitti à Litti Lab
+                    Conheça o laboratório
                   </a>
                 </li>
                 <li>
@@ -129,7 +113,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
                     href="#criar-ideia"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Montar Cartão-Ideia
+                    Conte o que você quer criar
                   </a>
                 </li>
               </ul>

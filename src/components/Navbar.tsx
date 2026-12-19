@@ -14,9 +14,9 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const navItems = [
-    { label: "Mesa de ateliê", href: "#mesa-atelie" },
-    { label: "Nossa origem", href: "#nossa-origem" },
-    { label: "Universo", href: "#universo" },
+    { label: "Materiais e técnicas", href: "#mesa-atelie" },
+    { label: "O laboratório", href: "#laboratorio" },
+    { label: "O que criamos", href: "#universo" },
     { label: "Criar pedido", href: "#criar-ideia" },
   ];
 
@@ -68,7 +68,7 @@ export const Navbar: React.FC = () => {
             href="#criar-ideia"
             className="hidden items-center gap-2 rounded-full bg-[#48105B] px-4 py-2 text-sm font-bold text-[#FFF8F2] shadow-tactile-btn sm:inline-flex"
           >
-            <span>Dar forma à ideia</span>
+            <span>O que podemos criar?</span>
             <Sparkles className="h-3.5 w-3.5 text-[#FF6B0A]" />
           </a>
 
@@ -108,7 +108,7 @@ export const Navbar: React.FC = () => {
             </div>
             <div className="mt-4 flex flex-col gap-3 border-t border-[#48105B]/10 pt-4">
               <div className="flex items-center justify-between text-xs font-semibold text-[#48105B]/75">
-                <span>Por Dani Lima • @litti.lab</span>
+                <span>Laboratório criativo • @litti.lab</span>
                 <span>Rio de Janeiro</span>
               </div>
               <a
@@ -116,7 +116,7 @@ export const Navbar: React.FC = () => {
                 onClick={() => setMobileOpen(false)}
                 className="flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-[#48105B] px-5 py-3 text-sm font-bold text-[#FFF8F2] shadow-tactile-btn"
               >
-                <span>Vamos dar uma forma só sua à ideia?</span>
+                <span>O que podemos criar hoje?</span>
               </a>
             </div>
           </motion.div>

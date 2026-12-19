@@ -462,7 +462,7 @@ export const WorkbenchSection: React.FC = () => {
               <span>Bancada interativa • Toque, arraste e vire</span>
             </div>
             <h2 className="font-fredoka text-3xl leading-[1.08] font-semibold text-[#48105B] sm:text-5xl">
-              Mesa de ateliê: sinta do que cada projeto é feito.
+              Explore materiais, técnicas e possibilidades de criação.
             </h2>
             <p className="mt-3 text-left text-base leading-relaxed text-[#48105B]/82 sm:text-lg">
               Puxe as amostras pela bancada, traga para perto e vire os cartões para

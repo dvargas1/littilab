@@ -31,13 +31,13 @@ const ActArtwork: React.FC<{ index: number }> = ({ index }) => {
             <span className="mt-2 h-2.5 w-2.5 rounded-full bg-[#FF6B0A]" />
             <div className="text-center">
               <p className="font-fredoka text-sm font-semibold text-[#48105B]">
-                Papelitti
+                Litti Lab
               </p>
               <p className="text-[11px] font-semibold text-[#48105B]/70">
-                Corte &amp; Dobra
+                Criar &amp; experimentar
               </p>
             </div>
-            <span className="text-[10px] font-bold text-[#48105B]/55">Origem</span>
+            <span className="text-[10px] font-bold text-[#48105B]/55">Inspiração</span>
           </div>
         </motion.div>
 
@@ -112,7 +112,7 @@ const ActArtwork: React.FC<{ index: number }> = ({ index }) => {
             Kits Híbridos &amp; Mesa Posta
           </p>
           <p className="text-xs text-[#FFE1E9]/85">
-            O DNA fica. O universo se abre.
+            Imaginar, experimentar e fazer.
           </p>
         </div>
         <FourPointSparkle size={22} fill="#FF6B0A" />
@@ -150,7 +150,7 @@ export const OriginScrollSection: React.FC = () => {
   return (
     <motion.section
       ref={sectionRef}
-      id="nossa-origem"
+      id="laboratorio"
       style={{ backgroundColor: bgColor }}
       className="relative py-24 transition-colors duration-150 sm:py-32"
     >
@@ -162,26 +162,26 @@ export const OriginScrollSection: React.FC = () => {
         <div className="max-w-3xl">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#FF6B0A]/40 bg-[#1E0B29]/70 px-4 py-1.5 text-xs font-bold text-[#FFE1E9] backdrop-blur-xs">
             <FourPointSparkle size={12} fill="#FF6B0A" />
-            <span>Nossa trajetória • Rio de Janeiro</span>
+            <span>Um lugar para criar • Rio de Janeiro</span>
           </div>
 
           <motion.h2
             style={{ color: headerTextColor }}
             className="font-fredoka text-3xl leading-[1.08] font-semibold sm:text-5xl lg:text-[3.35rem]"
           >
-            De uma origem em papel a um universo de possibilidades.
+            Criar abre possibilidades.
           </motion.h2>
 
           <motion.p
             style={{ color: subTextColor }}
             className="mt-4 max-w-2xl text-left text-lg leading-relaxed"
           >
-            A Papelitti é a origem, não um molde. Conheça os três movimentos que
-            transformaram o ateliê na <strong className="font-bold">Litti Lab</strong>.
+            Inspirar, criar e compartilhar fazem parte da mesma jornada. Conheça as
+            frentes do nosso laboratório criativo e as experiências que oferecemos.
           </motion.p>
         </div>
 
-        {/* 3 Sticky Stacking Story Cards */}
+        {/* 3 Sticky Stacking Lab Pillars */}
         <div className="mt-14 space-y-10 sm:mt-18 sm:space-y-14">
           {STORY_ACTS.map((act: StoryAct, idx: number) => {
             const stickyTop = 92 + idx * 24;

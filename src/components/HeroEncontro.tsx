@@ -74,7 +74,7 @@ const CUTOUT_TAGS: CutoutTagItem[] = [
 export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) => {
   const stageRef = useRef<HTMLDivElement>(null);
   const [activeNote, setActiveNote] = useState<string>(
-    "Toque nas camadas ou explore as frentes do ateliê."
+    "Toque nas camadas ou explore o que podemos criar."
   );
   const [sparkPulse, setSparkPulse] = useState(0);
 
@@ -110,7 +110,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
   const handleMouseLeave = () => {
     pointerX.set(0);
     pointerY.set(0);
-    setActiveNote("Toque nas camadas ou explore as frentes do ateliê.");
+    setActiveNote("Toque nas camadas ou explore o que podemos criar.");
   };
 
   const handleTagClick = (category: ShowcaseCategory) => {
@@ -120,12 +120,12 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
   };
 
   const marqueeItems = [
-    "O encontro vira possibilidade.",
-    "O DNA fica. O universo se abre.",
-    "Papelaria autoral + Impressão 3D + Mesa posta",
-    "Feito para surpreender. Pensado para você.",
-    "Criação possível na vida real.",
-    "Sua ideia. Outro nível de surpresa.",
+    "Inspirar, criar e compartilhar.",
+    "Um lugar para ideias ganharem vida.",
+    "Produtos, projetos e experiências.",
+    "Criar abre possibilidades.",
+    "Imaginar, experimentar, fazer.",
+    "O que podemos criar hoje?",
   ];
 
   return (
@@ -157,7 +157,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
               className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-[#48105B]/12 bg-[#FFE1E9] px-4 py-1.5 text-sm font-bold text-[#48105B]"
             >
               <FourPointSparkle size={13} fill="#FF3A6B" />
-              <span>Laboratório criativo de personalizados • por Dani Lima</span>
+              <span>Litti Lab • Laboratório criativo</span>
             </motion.div>
 
             <h1 className="font-fredoka text-[2.75rem] leading-[1.03] font-semibold tracking-[-0.02em] text-[#48105B] sm:text-6xl lg:text-[4.35rem]">
@@ -168,7 +168,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
                   transition={{ duration: 0.72, delay: 0.06, ease: [0.22, 1, 0.36, 1] }}
                   className="block"
                 >
-                  O encontro
+                  Um lugar
                 </motion.span>
               </span>
 
@@ -179,12 +179,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
                   transition={{ duration: 0.72, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
                   className="inline-flex flex-wrap items-center gap-3"
                 >
-                  <span>vira</span>
-                  <span className="inline-flex items-center gap-2 rounded-2xl border border-[#48105B]/12 bg-[#FFE1E9] px-3.5 py-1 text-[0.54em] font-medium text-[#48105B] shadow-sm align-middle">
-                    <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#FF3A6B]" />
-                    <span className="inline-block -ml-1.5 h-2.5 w-2.5 rounded-full bg-[#FF6B0A]" />
-                    <span>papel, 3D &amp; presença</span>
-                  </span>
+                  <span>para ideias</span>
                 </motion.span>
               </span>
 
@@ -195,7 +190,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
                   transition={{ duration: 0.78, delay: 0.26, ease: [0.22, 1, 0.36, 1] }}
                   className="relative inline-block"
                 >
-                  <span>possibilidade.</span>
+                  <span>ganharem vida.</span>
                   <svg
                     viewBox="0 0 280 16"
                     fill="none"
@@ -223,11 +218,11 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
               className="mt-5 max-w-xl text-left text-lg leading-relaxed text-[#48105B]/88 sm:text-[1.16rem]"
             >
               <strong className="font-bold text-[#48105B]">
-                Feito para surpreender. Pensado para você.
+                Criar abre possibilidades.
               </strong>{" "}
-              Da nossa raiz na papelaria autoral a um ateliê multimaterial no Rio de Janeiro:
-              combinamos recorte preciso, impressão 3D, mesa posta e presentes sob medida
-              para histórias reais.
+              Somos um laboratório de criação e experiências. Reunimos inspiração,
+              ferramentas, conhecimento e pessoas para imaginar, experimentar e fazer
+              acontecer — de produtos e projetos a oficinas e encontros.
             </motion.p>
 
             {/* CTAs */}
@@ -241,7 +236,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
                 href="#criar-ideia"
                 className="inline-flex items-center gap-2.5 rounded-full bg-[#48105B] px-6 py-3.5 text-base font-bold text-[#FFF8F2] shadow-tactile-btn"
               >
-                <span>Vamos dar uma forma só sua à ideia?</span>
+                <span>O que podemos criar hoje?</span>
                 <ArrowDownRight className="h-4 w-4 text-[#FF6B0A]" />
               </a>
 
@@ -250,7 +245,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
                 className="inline-flex items-center gap-2 rounded-full border border-[#48105B]/20 bg-[#FFE1E9]/70 px-5 py-3.5 text-base font-bold text-[#48105B] shadow-tactile-soft"
               >
                 <Layers className="h-4 w-4 text-[#48105B]" />
-                <span>Explorar mesa de ateliê</span>
+                <span>Conheça o laboratório</span>
               </a>
             </motion.div>
 
@@ -282,7 +277,7 @@ export const HeroEncontro: React.FC<HeroEncontroProps> = ({ onSelectCategory }) 
                   @litti.lab
                 </p>
                 <p className="mt-0.5 text-xs font-semibold text-[#48105B]/75">
-                  Ateliê autoral no Rio de Janeiro
+                  Laboratório criativo no Rio de Janeiro
                 </p>
               </div>
             </motion.div>
