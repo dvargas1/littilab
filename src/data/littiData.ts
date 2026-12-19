@@ -2,7 +2,7 @@ export const LITTI_CONTACT = {
   instagramHandle: "@litti.lab",
   instagramUrl: "https://www.instagram.com/litti.lab/",
   /** Apenas dígitos: DDI + DDD + número (ex.: "5521999999999"). */
-  whatsappNumber: "",
+  whatsappNumber: "5521971045154",
 } as const;
 
 export type ShowcaseCategory =
