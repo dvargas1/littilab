@@ -31,18 +31,18 @@ const ActArtwork: React.FC<{ index: number }> = ({ index }) => {
             <span className="mt-2 h-2.5 w-2.5 rounded-full bg-[#FF6B0A]" />
             <div className="text-center">
               <p className="font-fredoka text-sm font-semibold text-[#48105B]">
-                Litti Lab
+                Papelitti
               </p>
               <p className="text-[11px] font-semibold text-[#48105B]/70">
-                Criar &amp; experimentar
+                Corte &amp; Dobra
               </p>
             </div>
-            <span className="text-[10px] font-bold text-[#48105B]/55">Inspiração</span>
+            <span className="text-[10px] font-bold text-[#48105B]/55">Origem</span>
           </div>
         </motion.div>
 
         <div className="absolute right-4 bottom-4 rounded-full bg-[#48105B]/90 px-3 py-1 text-[11px] font-bold text-[#FFE1E9] border border-[#FFF8F2]/15">
-          Detalhe artesanal
+          Cuidado no detalhe
         </div>
       </div>
     );
@@ -72,50 +72,55 @@ const ActArtwork: React.FC<{ index: number }> = ({ index }) => {
 
         {/* Floating Dialogue Pills */}
         <span className="absolute top-5 left-5 rounded-full border border-[#FFF8F2]/15 bg-[#48105B]/90 px-3 py-1 text-xs font-bold text-[#FFF8F2]">
-          Quem vai receber?
+          Ideia + Encontro
         </span>
         <span className="absolute right-5 bottom-5 rounded-full border border-[#FF6B0A]/40 bg-[#FF6B0A] px-3 py-1 text-xs font-bold text-[#1E0B29]">
-          Qual memória fica?
+          Criar junto muda tudo.
         </span>
       </div>
     );
   }
 
-  // Act 03: Multi-material Universe (Paper + 3D + Mesa Posta + Kits)
+  // Act 03: The 4 Official Strategic Pillars (Criar, Experimentar, Desenvolver, Conectar)
   return (
     <div className="relative grid h-64 w-full grid-cols-2 gap-3 overflow-hidden rounded-3xl border border-[#FF6B0A]/30 bg-[#1E0B29] p-4 sm:h-80 sm:p-5">
-      <div className="flex flex-col justify-between rounded-2xl border border-[#FFF8F2]/12 bg-[#48105B]/75 p-3.5">
-        <span className="inline-flex w-fit items-center gap-1 rounded-full bg-[#FF6B0A] px-2.5 py-0.5 text-[11px] font-bold text-[#1E0B29]">
-          Impressão 3D
-        </span>
-        <div>
-          <p className="font-fredoka text-base font-semibold text-[#FFF8F2]">
-            Volume &amp; Relevo
-          </p>
-          <p className="text-xs text-[#FFE1E9]/80">Peças rígidas sob medida</p>
-        </div>
-      </div>
-
       <div className="flex flex-col justify-between rounded-2xl border border-[#FFF8F2]/12 bg-[#FFE1E9] p-3.5 text-[#48105B]">
-        <span className="inline-flex w-fit items-center gap-1 rounded-full bg-[#48105B] px-2.5 py-0.5 text-[11px] font-bold text-[#FFF8F2]">
-          Papelaria
+        <span className="inline-flex w-fit items-center rounded-full bg-[#48105B] px-2.5 py-0.5 text-[11px] font-bold text-[#FFF8F2]">
+          Criar
         </span>
-        <div>
-          <p className="font-fredoka text-base font-semibold">Corte Autoral</p>
-          <p className="text-xs text-[#48105B]/80">Gramatura &amp; camadas</p>
-        </div>
+        <p className="font-fredoka text-sm leading-tight font-semibold sm:text-base">
+          Ideias que ganham forma.
+        </p>
       </div>
 
-      <div className="col-span-2 flex items-center justify-between rounded-2xl border border-[#FF3A6B]/35 bg-gradient-to-r from-[#48105B] via-[#340C44] to-[#1E0B29] px-4 py-3">
-        <div>
-          <p className="font-fredoka text-base font-semibold text-[#FFF8F2]">
-            Kits Híbridos &amp; Mesa Posta
+      <div className="flex flex-col justify-between rounded-2xl border border-[#FF3A6B]/40 bg-[#FF3A6B] p-3.5 text-[#FFF8F2]">
+        <span className="inline-flex w-fit items-center rounded-full bg-[#1E0B29]/25 px-2.5 py-0.5 text-[11px] font-bold text-[#FFF8F2]">
+          Experimentar
+        </span>
+        <p className="font-fredoka text-sm leading-tight font-semibold sm:text-base">
+          Criatividade que se vive.
+        </p>
+      </div>
+
+      <div className="flex flex-col justify-between rounded-2xl border border-[#FFF8F2]/12 bg-[#48105B]/85 p-3.5 text-[#FFF8F2]">
+        <span className="inline-flex w-fit items-center rounded-full bg-[#FF6B0A] px-2.5 py-0.5 text-[11px] font-bold text-[#1E0B29]">
+          Desenvolver
+        </span>
+        <p className="font-fredoka text-sm leading-tight font-semibold sm:text-base">
+          Ideias que viram projetos.
+        </p>
+      </div>
+
+      <div className="flex flex-col justify-between rounded-2xl border border-[#FFF8F2]/18 bg-[#FFF8F2] p-3.5 text-[#48105B]">
+        <span className="inline-flex w-fit items-center rounded-full bg-[#FFE1E9] px-2.5 py-0.5 text-[11px] font-bold text-[#48105B]">
+          Conectar
+        </span>
+        <div className="flex items-end justify-between gap-2">
+          <p className="font-fredoka text-sm leading-tight font-semibold sm:text-base">
+            Criar é conectar.
           </p>
-          <p className="text-xs text-[#FFE1E9]/85">
-            Imaginar, experimentar e fazer.
-          </p>
+          <FourPointSparkle size={16} fill="#FF6B0A" className="shrink-0" />
         </div>
-        <FourPointSparkle size={22} fill="#FF6B0A" />
       </div>
     </div>
   );
@@ -150,7 +155,7 @@ export const OriginScrollSection: React.FC = () => {
   return (
     <motion.section
       ref={sectionRef}
-      id="laboratorio"
+      id="nossa-origem"
       style={{ backgroundColor: bgColor }}
       className="relative py-24 transition-colors duration-150 sm:py-32"
     >
@@ -162,26 +167,28 @@ export const OriginScrollSection: React.FC = () => {
         <div className="max-w-3xl">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#FF6B0A]/40 bg-[#1E0B29]/70 px-4 py-1.5 text-xs font-bold text-[#FFE1E9] backdrop-blur-xs">
             <FourPointSparkle size={12} fill="#FF6B0A" />
-            <span>Um lugar para criar • Rio de Janeiro</span>
+            <span>Manifesto &amp; trajetória • Da Papelitti ao Litti Lab</span>
           </div>
 
           <motion.h2
             style={{ color: headerTextColor }}
             className="font-fredoka text-3xl leading-[1.08] font-semibold sm:text-5xl lg:text-[3.35rem]"
           >
-            Criar abre possibilidades.
+            De uma origem em papel a um universo de possibilidades.
           </motion.h2>
 
           <motion.p
             style={{ color: subTextColor }}
             className="mt-4 max-w-2xl text-left text-lg leading-relaxed"
           >
-            Inspirar, criar e compartilhar fazem parte da mesma jornada. Conheça as
-            frentes do nosso laboratório criativo e as experiências que oferecemos.
+            A Papelitti foi onde muitas ideias começaram a ganhar forma. O{" "}
+            <strong className="font-bold">Litti Lab</strong> é o próximo capítulo: um
+            laboratório criativo independente, aberto a novas ideias, produtos, soluções
+            e experiências.
           </motion.p>
         </div>
 
-        {/* 3 Sticky Stacking Lab Pillars */}
+        {/* 3 Sticky Stacking Story Cards */}
         <div className="mt-14 space-y-10 sm:mt-18 sm:space-y-14">
           {STORY_ACTS.map((act: StoryAct, idx: number) => {
             const stickyTop = 92 + idx * 24;

@@ -61,7 +61,7 @@ export function App() {
       </main>
 
       {/* Editorial Footer */}
-      <Footer />
+      <Footer onSelectCategory={setActiveCategory} />
     </div>
   );
 }

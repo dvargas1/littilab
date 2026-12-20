@@ -1,10 +1,15 @@
 import React, { useState } from "react";
-import { ArrowUp, MapPin } from "lucide-react";
+import { ArrowUp, MapPin, MessageCircle } from "lucide-react";
 import {
   EncontrosPattern,
   FourPointSparkle,
   LittiSignature,
 } from "./BrandMark";
+import { LITTI_CONTACT, type ShowcaseCategory } from "../data/littiData";
+
+interface FooterProps {
+  onSelectCategory: (category: ShowcaseCategory) => void;
+}
 
 const BRAND_SWATCHES = [
   { name: "Rosa encontro", hex: "#FF3A6B" },
@@ -14,10 +19,16 @@ const BRAND_SWATCHES = [
   { name: "Rosa acolhimento", hex: "#FFE1E9" },
 ];
 
-export const Footer: React.FC = () => {
+export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
   const [hoveredSwatch, setHoveredSwatch] = useState<string>(
     "Cores com memória e presença."
   );
+
+  const handleCategoryJump = (cat: ShowcaseCategory) => {
+    onSelectCategory(cat);
+    const el = document.getElementById("universo");
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <footer className="relative overflow-hidden bg-[#1E0B29] text-[#FFF8F2]">
@@ -38,23 +49,33 @@ export const Footer: React.FC = () => {
             <LittiSignature variant="light" symbolSize={42} />
 
             <p className="mt-6 font-fredoka max-w-md text-2xl leading-snug font-medium text-[#FFF8F2] sm:text-3xl">
-              Um lugar para ideias ganharem vida.
+              Onde ideias encontram forma.
             </p>
 
             <p className="mt-3 max-w-md text-left text-sm leading-relaxed text-[#FFE1E9]/85">
-              Somos um laboratório de criação e experiências no Rio de Janeiro.
-              Inspiramos, criamos e compartilhamos por meio de produtos, projetos,
-              oficinas, workshops e encontros.
+              O <strong className="text-[#FFF8F2]">Litti Lab</strong> é um laboratório
+              criativo de produtos, soluções e experiências. Um espaço para explorar
+              ideias, experimentar possibilidades e transformar vontades em coisas reais.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <a
-                href="https://www.instagram.com/litti.lab/"
+                href={`https://wa.me/${LITTI_CONTACT.whatsappNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[#FF3A6B] px-5 py-2.5 text-sm font-bold text-[#FFF8F2] transition-transform hover:-translate-y-0.5"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#FF6B0A] px-5 py-2.5 text-sm font-bold text-[#1E0B29] transition-transform hover:-translate-y-0.5"
               >
-                <span>@litti.lab no Instagram</span>
+                <MessageCircle className="h-4 w-4" />
+                <span>WhatsApp {LITTI_CONTACT.whatsappDisplay}</span>
+              </a>
+
+              <a
+                href={LITTI_CONTACT.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#FF3A6B] px-5 py-2.5 text-sm font-bold text-[#FFF8F2] transition-transform hover:-translate-y-0.5"
+              >
+                <span>{LITTI_CONTACT.instagramHandle} no Instagram</span>
               </a>
 
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#FFF8F2]/15 bg-[#48105B]/60 px-4 py-2.5 text-xs font-semibold text-[#FFE1E9]">
@@ -68,20 +89,25 @@ export const Footer: React.FC = () => {
           <div className="sm:grid sm:grid-cols-2 sm:gap-8 lg:col-span-6">
             <div>
               <h3 className="font-fredoka text-lg font-semibold text-[#FFF8F2]">
-                Frentes do laboratório
+                Pilares do laboratório
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
-                {[
-                  ["Litti Cria", "Produtos, presentes e projetos autorais"],
-                  ["Litti Experiências", "Oficinas, workshops e encontros"],
-                  ["Litti Desenvolve", "Soluções sob medida para marcas"],
-                  ["Litti Comunidade", "Trocas e iniciativas colaborativas"],
-                ].map(([name, detail]) => (
-                  <li key={name} className="text-sm">
-                    <span className="font-semibold text-[#FFE1E9]/90">
-                      {name}
-                    </span>
-                    <p className="text-xs text-[#FFE1E9]/65">{detail}</p>
+                {(
+                  [
+                    "Criar",
+                    "Experimentar",
+                    "Desenvolver",
+                    "Conectar",
+                  ] as ShowcaseCategory[]
+                ).map((cat) => (
+                  <li key={cat}>
+                    <button
+                      type="button"
+                      onClick={() => handleCategoryJump(cat)}
+                      className="text-left font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A] cursor-pointer"
+                    >
+                      {cat}
+                    </button>
                   </li>
                 ))}
               </ul>
@@ -89,7 +115,7 @@ export const Footer: React.FC = () => {
 
             <div className="mt-8 sm:mt-0">
               <h3 className="font-fredoka text-lg font-semibold text-[#FFF8F2]">
-                Explorar o site
+                Navegar pela mesa
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li>
@@ -97,15 +123,15 @@ export const Footer: React.FC = () => {
                     href="#mesa-atelie"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Materiais e técnicas
+                    Mesa de ateliê interativa
                   </a>
                 </li>
                 <li>
                   <a
-                    href="#laboratorio"
+                    href="#nossa-origem"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Conheça o laboratório
+                    Da Papelitti à Litti Lab
                   </a>
                 </li>
                 <li>
@@ -113,7 +139,7 @@ export const Footer: React.FC = () => {
                     href="#criar-ideia"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Conte o que você quer criar
+                    Montar Cartão-Ideia
                   </a>
                 </li>
               </ul>
@@ -146,7 +172,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-2">
             <FourPointSparkle size={12} fill="#FF6B0A" />
             <span>
-              © {new Date().getFullYear()} Litti Lab • Criação possível na vida real.
+              © {new Date().getFullYear()} Litti Lab • Onde ideias encontram forma. Criar junto muda tudo.
             </span>
           </div>
 

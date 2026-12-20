@@ -27,10 +27,10 @@ import {
 
 const FILTER_CATEGORIES: ShowcaseCategory[] = [
   "Tudo",
-  "Brindes & Kits",
-  "Impressão 3D",
-  "Papelaria Criativa",
-  "Mesa Posta & Datas",
+  "Criar",
+  "Experimentar",
+  "Desenvolver",
+  "Conectar",
 ];
 
 /** Art-directed editorial lookbook frame (ready for real studio photography) */
@@ -92,7 +92,7 @@ const EditorialProjectVisual: React.FC<{
 
           <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#FFF8F2]/92 px-3 py-1 text-[11px] font-bold text-[#48105B]">
             <Camera className="h-3 w-3 text-[#48105B]/70" />
-            <span>Moldura editorial • Papel + 3D</span>
+            <span>Moldura editorial • Produtos, brindes &amp; kits</span>
           </div>
         </div>
       );
@@ -122,7 +122,7 @@ const EditorialProjectVisual: React.FC<{
 
           <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#1E0B29]/85 px-3 py-1 text-[11px] font-bold text-[#FFE1E9]">
             <Camera className="h-3 w-3" />
-            <span>Série Impressão 3D</span>
+            <span>Novos materiais &amp; impressão 3D</span>
           </div>
         </div>
       );
@@ -137,32 +137,32 @@ const EditorialProjectVisual: React.FC<{
             <div className="flex h-40 w-28 flex-col items-center justify-between rounded-t-[999px] rounded-b-xl border border-[#48105B]/20 bg-[#FFF8F2] p-3 shadow-paper">
               <FourPointSparkle size={12} fill="#FF6B0A" className="mt-1" />
               <div className="space-y-1 text-center">
-                <span className="block font-fredoka text-xs font-semibold text-[#48105B]">
-                  Menu do Dia
-                </span>
-                <span className="mx-auto block h-1 w-12 rounded bg-[#48105B]/15" />
-                <span className="mx-auto block h-1 w-10 rounded bg-[#48105B]/15" />
+                  <span className="block font-fredoka text-xs font-semibold text-[#48105B]">
+                    Oficina Criativa
+                  </span>
+                  <span className="mx-auto block h-1 w-12 rounded bg-[#48105B]/15" />
+                  <span className="mx-auto block h-1 w-10 rounded bg-[#48105B]/15" />
+                </div>
+                <span className="text-[9px] font-bold text-[#48105B]/60">Litti Lab</span>
               </div>
-              <span className="text-[9px] font-bold text-[#48105B]/60">Litti Lab</span>
+
+              {/* Hands-on Workshop Badge */}
+              <div className="flex flex-col items-center gap-2">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full border-[6px] border-[#FF6B0A] bg-[#FFF8F2] shadow-md">
+                  <span className="font-fredoka text-[10px] font-semibold text-[#48105B]">
+                    Prática
+                  </span>
+                </div>
+                <span className="rounded-lg bg-[#48105B] px-2.5 py-1 text-[10px] font-bold text-[#FFF8F2]">
+                  Sob consulta
+                </span>
+              </div>
             </div>
 
-            {/* 3D Napkin / Place Ring */}
-            <div className="flex flex-col items-center gap-2">
-              <div className="flex h-16 w-16 items-center justify-center rounded-full border-[6px] border-[#FF6B0A] bg-[#FFF8F2] shadow-md">
-                <span className="font-fredoka text-[10px] font-semibold text-[#48105B]">
-                  Anel 3D
-                </span>
-              </div>
-              <span className="rounded-lg bg-[#48105B] px-2.5 py-1 text-[10px] font-bold text-[#FFF8F2]">
-                Marcador
-              </span>
+            <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#FFF8F2]/92 px-3 py-1 text-[11px] font-bold text-[#48105B]">
+              <Camera className="h-3 w-3" />
+              <span>Oficinas &amp; Experiências</span>
             </div>
-          </div>
-
-          <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#FFF8F2]/92 px-3 py-1 text-[11px] font-bold text-[#48105B]">
-            <Camera className="h-3 w-3" />
-            <span>Cena de Mesa Posta</span>
-          </div>
         </div>
       );
 
@@ -192,7 +192,7 @@ const EditorialProjectVisual: React.FC<{
 
           <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#FFE1E9] px-3 py-1 text-[11px] font-bold text-[#48105B]">
             <Camera className="h-3 w-3" />
-            <span>DNA Papelaria Criativa</span>
+            <span>Papelaria &amp; Celebrações</span>
           </div>
         </div>
       );
@@ -230,7 +230,7 @@ const EditorialProjectVisual: React.FC<{
           </div>
           <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#48105B] px-3 py-1 text-[11px] font-bold text-[#FFF8F2]">
             <Camera className="h-3 w-3 text-[#FF6B0A]" />
-            <span>Objetos &amp; Suportes 3D</span>
+            <span>Encontros, Grupos &amp; Colaborações</span>
           </div>
         </div>
       );
@@ -252,7 +252,7 @@ const EditorialProjectVisual: React.FC<{
               </div>
               <div>
                 <p className="font-fredoka text-sm font-semibold">
-                  Um lugar para criar, experimentar e compartilhar.
+                  Onde ideias encontram forma.
                 </p>
               </div>
             </div>
@@ -266,7 +266,7 @@ const EditorialProjectVisual: React.FC<{
 
           <div className="absolute bottom-3 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#FFF8F2]/15 px-3 py-1 text-[11px] font-bold text-[#FFF8F2] backdrop-blur-xs">
             <Camera className="h-3 w-3 text-[#FF6B0A]" />
-            <span>Projetos Corporativos &amp; Marcas</span>
+            <span>Projetos Sob Medida &amp; Marcas</span>
           </div>
         </div>
       );
@@ -406,14 +406,14 @@ export const ShowcaseSection: React.FC<ShowcaseSectionProps> = ({
         <div className="max-w-3xl">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#FFE1E9] px-3.5 py-1 text-xs font-bold text-[#48105B]">
             <Layers className="h-3.5 w-3.5" />
-            <span>Vitrine editorial • Frentes de criação</span>
+            <span>Os 4 pilares • Criar • Experimentar • Desenvolver • Conectar</span>
           </div>
           <h2 className="font-fredoka text-3xl leading-[1.08] font-semibold text-[#48105B] sm:text-5xl">
-            Produtos, projetos e experiências criativas.
+            Produtos, soluções e experiências criativas.
           </h2>
           <p className="mt-3 text-left text-base leading-relaxed text-[#48105B]/82 sm:text-lg">
-            Conheça algumas possibilidades da Litti Lab: criações autorais,
-            personalizados, presentes e soluções para pessoas e marcas.
+            Filtre por pilar ou toque em qualquer cartão para conhecer o que incluímos,
+            como funciona e o que personalizamos juntos.
           </p>
         </div>
 
@@ -552,7 +552,7 @@ export const ShowcaseSection: React.FC<ShowcaseSectionProps> = ({
               {/* Combination of Materials */}
               <div className="mt-6">
                 <h4 className="font-fredoka text-lg font-semibold text-[#48105B]">
-                  Combinação de materiais
+                  O que inclui / como funciona
                 </h4>
                 <ul className="mt-3 space-y-2.5">
                   {selectedProject.materials.map((mat) => (
@@ -574,7 +574,7 @@ export const ShowcaseSection: React.FC<ShowcaseSectionProps> = ({
               {/* What Can Be Customized */}
               <div className="mt-6">
                 <h4 className="font-fredoka text-lg font-semibold text-[#48105B]">
-                  O que personalizamos para você
+                  O que personalizamos juntos
                 </h4>
                 <ul className="mt-3 space-y-2.5">
                   {selectedProject.customizable.map((cust) => (

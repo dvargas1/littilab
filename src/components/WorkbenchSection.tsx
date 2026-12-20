@@ -31,7 +31,7 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
             <span className="rounded-md bg-[#FFE1E9] px-2 py-0.5 text-[11px] font-bold text-[#48105B]">
               {piece.code} • {piece.tag}
             </span>
-            <span className="text-[11px] font-bold text-[#48105B]/60">300g/m²</span>
+            <span className="text-[11px] font-bold text-[#48105B]/60">Paleta oficial</span>
           </div>
 
           {/* Tactile Swatch Chips */}
@@ -79,7 +79,7 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
           </div>
 
           <p className="my-2 font-fredoka text-[1.2rem] leading-[1.15] font-semibold text-[#48105B]">
-            “Feito para surpreender. Pensado para você.”
+            “Onde ideias encontram forma. Criar junto muda tudo.”
           </p>
 
           <div className="flex items-center justify-between border-t border-[#48105B]/12 pt-2">
@@ -96,7 +96,7 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
             <span className="rounded-full bg-[#FFF8F2]/14 px-2.5 py-0.5 text-[11px] font-bold text-[#FFF8F2]">
               {piece.tag}
             </span>
-            <span className="text-[11px] font-bold text-[#FFE1E9]/85">0.16mm</span>
+            <span className="text-[11px] font-bold text-[#FFE1E9]/85">Lab</span>
           </div>
 
           {/* Topographic 3D Extrusion Layers Graphic */}
@@ -143,7 +143,7 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
                 fontWeight="700"
                 fontFamily="Fredoka, sans-serif"
               >
-                Relevo 3D
+                Novas Formas
               </text>
             </svg>
           </div>
@@ -164,7 +164,7 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
           <div className="flex flex-col items-center gap-1.5">
             <span className="h-3.5 w-3.5 rounded-full border-2 border-[#48105B]/35 bg-[#FFE1E9] shadow-inner" />
             <span className="text-[11px] font-bold text-[#48105B]/70">
-              {piece.tag} • Menu &amp; Lugar
+              {piece.tag} • Oficinas &amp; vivências
             </span>
           </div>
 
@@ -176,7 +176,7 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
           </div>
 
           <div className="w-full border-t border-dashed border-[#48105B]/20 pt-2 text-[11px] font-semibold text-[#48105B]/75">
-            Corte em arco + apoio personalizado
+            Oficinas, encontros &amp; trocas
           </div>
         </div>
       );
@@ -211,13 +211,13 @@ const PieceFrontArtwork: React.FC<{ piece: WorkbenchPiece }> = ({ piece }) => {
             <div className="flex items-center gap-2.5">
               <div className="flex h-14 w-14 -rotate-6 items-center justify-center rounded-xl border border-[#48105B]/20 bg-[#FFF8F2] shadow-sm">
                 <span className="font-fredoka text-xs font-semibold text-[#48105B]">
-                  Papel
+                  Ideia
                 </span>
               </div>
               <FourPointSparkle size={14} fill="#FF3A6B" />
               <div className="flex h-14 w-14 rotate-6 items-center justify-center rounded-2xl bg-[#48105B] text-[#FFF8F2] shadow-md">
                 <span className="font-fredoka text-xs font-semibold text-[#FF6B0A]">
-                  + 3D
+                  Forma
                 </span>
               </div>
             </div>
@@ -459,15 +459,15 @@ export const WorkbenchSection: React.FC = () => {
           <div className="max-w-2xl">
             <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#FFE1E9] px-3.5 py-1 text-xs font-bold text-[#48105B]">
               <Hand className="h-3.5 w-3.5 text-[#48105B]" />
-              <span>Bancada interativa • Toque, arraste e vire</span>
+              <span>Bancada do laboratório • Toque, arraste e vire</span>
             </div>
             <h2 className="font-fredoka text-3xl leading-[1.08] font-semibold text-[#48105B] sm:text-5xl">
-              Explore materiais, técnicas e possibilidades de criação.
+              A gente acredita que ideias não foram feitas para ficar guardadas.
             </h2>
             <p className="mt-3 text-left text-base leading-relaxed text-[#48105B]/82 sm:text-lg">
-              Puxe as amostras pela bancada, traga para perto e vire os cartões para
-              descobrir como papelaria autoral, impressão 3D e acabamento manual
-              conversam na prática.
+              Puxe as amostras pela bancada e vire os cartões para conhecer como
+              produtos, soluções e experiências ganham forma por aqui — com curiosidade,
+              troca e cuidado em cada detalhe.
             </p>
           </div>
 
