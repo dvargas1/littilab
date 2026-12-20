@@ -31,18 +31,18 @@ const ActArtwork: React.FC<{ index: number }> = ({ index }) => {
             <span className="mt-2 h-2.5 w-2.5 rounded-full bg-[#FF6B0A]" />
             <div className="text-center">
               <p className="font-fredoka text-sm font-semibold text-[#48105B]">
-                Papelitti
+                Litti Lab
               </p>
               <p className="text-[11px] font-semibold text-[#48105B]/70">
-                Corte &amp; Dobra
+                Ideia &amp; Repertório
               </p>
             </div>
-            <span className="text-[10px] font-bold text-[#48105B]/55">Origem</span>
+            <span className="text-[10px] font-bold text-[#48105B]/55">Ponto de partida</span>
           </div>
         </motion.div>
 
         <div className="absolute right-4 bottom-4 rounded-full bg-[#48105B]/90 px-3 py-1 text-[11px] font-bold text-[#FFE1E9] border border-[#FFF8F2]/15">
-          Cuidado no detalhe
+          Curiosidade &amp; escuta
         </div>
       </div>
     );
@@ -155,7 +155,7 @@ export const OriginScrollSection: React.FC = () => {
   return (
     <motion.section
       ref={sectionRef}
-      id="nossa-origem"
+      id="manifesto"
       style={{ backgroundColor: bgColor }}
       className="relative py-24 transition-colors duration-150 sm:py-32"
     >
@@ -167,24 +167,23 @@ export const OriginScrollSection: React.FC = () => {
         <div className="max-w-3xl">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#FF6B0A]/40 bg-[#1E0B29]/70 px-4 py-1.5 text-xs font-bold text-[#FFE1E9] backdrop-blur-xs">
             <FourPointSparkle size={12} fill="#FF6B0A" />
-            <span>Manifesto &amp; trajetória • Da Papelitti ao Litti Lab</span>
+            <span>Manifesto Litti Lab • Ideia, encontro e forma</span>
           </div>
 
           <motion.h2
             style={{ color: headerTextColor }}
             className="font-fredoka text-3xl leading-[1.08] font-semibold sm:text-5xl lg:text-[3.35rem]"
           >
-            De uma origem em papel a um universo de possibilidades.
+            Onde ideias encontram forma.
           </motion.h2>
 
           <motion.p
             style={{ color: subTextColor }}
             className="mt-4 max-w-2xl text-left text-lg leading-relaxed"
           >
-            A Papelitti foi onde muitas ideias começaram a ganhar forma. O{" "}
-            <strong className="font-bold">Litti Lab</strong> é o próximo capítulo: um
-            laboratório criativo independente, aberto a novas ideias, produtos, soluções
-            e experiências.
+            Entre imaginar e realizar existe um espaço cheio de possibilidades. O{" "}
+            <strong className="font-bold">Litti Lab</strong> é um laboratório criativo
+            independente que transforma ideias em produtos, soluções e experiências.
           </motion.p>
         </div>
 

@@ -128,10 +128,10 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
                 </li>
                 <li>
                   <a
-                    href="#nossa-origem"
+                    href="#manifesto"
                     className="font-semibold text-[#FFE1E9]/80 transition-colors hover:text-[#FF6B0A]"
                   >
-                    Da Papelitti à Litti Lab
+                    Manifesto Litti Lab
                   </a>
                 </li>
                 <li>

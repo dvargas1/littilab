@@ -15,7 +15,7 @@ export const Navbar: React.FC = () => {
 
   const navItems = [
     { label: "Bancada", href: "#mesa-atelie" },
-    { label: "Manifesto", href: "#nossa-origem" },
+    { label: "Manifesto", href: "#manifesto" },
     { label: "Pilares", href: "#universo" },
     { label: "Começar ideia", href: "#criar-ideia" },
   ];
